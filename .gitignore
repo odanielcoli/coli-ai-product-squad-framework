@@ -1,0 +1,10 @@
+.squad-local/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
